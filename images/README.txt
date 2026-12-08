@@ -1,0 +1,1 @@
+Place your downloaded perfume photos in this folder if you want to use local images. Current demo photos load from Unsplash URLs in script.js.
